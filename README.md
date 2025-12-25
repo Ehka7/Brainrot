@@ -1,0 +1,2 @@
+# Brainrot
+first
